@@ -1,0 +1,26 @@
+echo "# CLASE1" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/UnewebInstituto/CLASE1.git
+git push -u origin main
+
+git remote add origin https://github.com/UnewebInstituto/CLASE1.git
+git branch -M main
+git push -u origin main
+
+mouhamedhayek14@gmail.com;
+mauriciomillan815@gmail.com;
+luisgomez06111111@gmail.com;
+deyerlinrangel1707@gmail.com;
+orte.dayana@gmail.com;
+leilarizo.08@gmail.com;
+francisoantoniomendoza7@gmail.com;
+guerreroyaribaymaryuri@gmail.com;
+delgadojulio1985@gmail.com;
+rams_yang@hotmail.com;
+ivangar.1904@gmail.com;
+ashleymoreno@gmail.com;
+tarazonaraul4@gmail.com;
+dainersalazar51@gmail.com;

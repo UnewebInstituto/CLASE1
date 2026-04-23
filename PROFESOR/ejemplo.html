@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-align: center;
+        }
+        h1{
+            color:blue;
+            font-size: x-large;
+        }
+        header{
+            color:purple;            
+        }
+        section{
+            background-color: gray;
+            color:white;
+        }
+        footer{
+            color:blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ejemplo</h1>
+    <header>Artículo de ejemplo para la clase</header>
+    <section id="contenido" onmouseenter="entrar()" onmouseleave="salir()">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque totam iste deserunt minima eligendi sit molestiae, voluptatem voluptate illum voluptatibus maxime id saepe omnis sapiente tempora sequi eius quaerat dolore temporibus! Neque esse quibusdam amet qui eos est placeat, praesentium beatae rerum aut exercitationem atque deleniti! Autem recusandae reprehenderit itaque?</section>
+    <footer>Pie de artículo</footer>
+    <script>
+        function entrar(){
+            let contenido = document.getElementById("contenido");
+            contenido.style.backgroundColor = 'white';
+            contenido.style.color = 'black';
+        }
+
+        function salir(){
+            let contenido = document.getElementById("contenido");
+            contenido.style.backgroundColor = 'gray';
+            contenido.style.color = 'white';
+        }
+    </script>
+</body>
+</html>
